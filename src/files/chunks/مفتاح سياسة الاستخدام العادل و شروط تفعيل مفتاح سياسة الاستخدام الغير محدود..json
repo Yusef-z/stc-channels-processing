@@ -1,0 +1,50 @@
+[
+	{
+		"chunk": "سياسة الاستخدام العادل (FUP) تطبق على جميع الباقات التي تحتوي على بيانات غير محدودة (UL data freebies):\n\n| اسم الباقة | FUP Local Data |\n|-------------------------------|--------------------------------------------------|\n| Business Postpaid 800 - أعمال مفوتر 800 | Unlimited Data (Data speed throttled to 1 Mbps after 10 GB/day) |\n| Business Jawal Network 400 | Unlimited Data (Data speed throttled to 512 Kbps after 7 GB/day) |\n| Business Network Premium 400 | Unlimited Data (Data speed throttled to 512 Kbps after 7 GB/day) |\n| Business Postpaid 450 - أعمال مفوتر 450 | Unlimited Data (Data speed throttled to 512 Kbps after 7 GB/day) |\n| Mobile Device Package - Gold | Unlimited Data (Data speed throttled to 512 Kbps after 7 GB/day) |\n| Mobile Device Package - Platinum | Unlimited Data (Data speed throttled to 512 Kbps after 7 GB/day) |\n| Quicknet UL 4G | Unlimited Data (Data speed throttled to 512 Kbps after 7 GB/day) |\n| Quicknet UL 5G | Unlimited Data (Data speed throttled to 1 Mbps after 15 GB/day) |",
+		"metadata": {
+			"expirationDate": null,
+			"sourceName": "مفتاح سياسة الاستخدام العادل و شروط تفعيل مفتاح سياسة الاستخدام الغير محدود.",
+			"sourceUrl": "https://storage.googleapis.com/stc-channels/%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84%20%D9%88%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20%D9%85%D8%AD%D8%AF%D9%88%D8%AF..pdf"
+		}
+	},
+	{
+		"chunk": "شروط تفعيل مفتاح سياسة الاستخدام الغير محدود (FUP Key):\n\n| قائمة العميل | الشروط | الاستثناء |\n|--------------------|------------------------------------------------------------------------|------------------------------------------------|\n| جديد (New) | بعد 3 أشهر | دفع رسوم أول ثلاث شهور (stcc & upsource) |\n| أزرق، فضي (Blue, Silver) | - | دفع رسوم أول ثلاث شهور (stcc & upsource) |\n| ذهبي وما فوق (Gold and Above) | يمكن لمنفذ الخدمة إضافة المفتاح دون شروط | - |\n\nملاحظة:\nعدم تفعيل مفتاح سياسة الاستخدام الغير محدود (FUP) في حال وجود مديونية على السجل طالب الخدمة والسجلات تحت هوية المالك.",
+		"metadata": {
+			"expirationDate": null,
+			"sourceName": "مفتاح سياسة الاستخدام العادل و شروط تفعيل مفتاح سياسة الاستخدام الغير محدود.",
+			"sourceUrl": "https://storage.googleapis.com/stc-channels/%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84%20%D9%88%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20%D9%85%D8%AD%D8%AF%D9%88%D8%AF..pdf"
+		}
+	},
+	{
+		"chunk": "تمت إضافة مفتاح استثناء سياسة الاستخدام العادل (FUP) لخدمات القيمة المضافة المدفوعة من التخصيص (VAS Chargeable Key).\n\n| BYOP Value Added Services | List Price |\n|---------------------------|-----------|\n| Item | |\n| BYOP VAS | SAR0.00 |\n\n| FUP Exception VAS | List Price |\n|---------------------------|-----------|\n| Item | |\n| None | SAR0.00 |\n| FUP Exception VAS - GOV | SAR0.00 |\n| FUP Exception VAS - Chargeable | SAR 60 |\n| FUP Exception VAS - Free | SAR0.00 |\n\n| Activate or Deactivate CMS Promotion | List Price |\n|--------------------------------------|-----------|\n| Item | |\n| Activate or Deactivate CMS Promotion | SAR0.00 |\n\n| Value Added Services 3 | List Price |\n|------------------------|-----------|\n| Item | |\n| Beep Service - Postpaid| SAR0.00 |\n\n| Line # | Product | Unit Net Price | Qty | Promotion |\n|--------|----------------------------------------------|----------------|-----|-----------|\n| 1 | Ajawel Business - الجوال - أجوال الأعمال | SAR0.00 | 1 | |\n| 2 | Business Postpaid 000 Package (Mobile Voice) | SAR000.00 | 1 | |\n| 3 | Unified Group - مجموعة موحدة | SAR0.00 | 1 | |\n| 4 | 5G Add On - Recurring Billing - 5G Add On - Recurring Billing | SAR0.00 | 1 | |\n| 5 | FUP Exception VAS - Chargeable | SAR10.00 | 1 | |",
+		"metadata": {
+			"expirationDate": null,
+			"sourceName": "مفتاح سياسة الاستخدام العادل و شروط تفعيل مفتاح سياسة الاستخدام الغير محدود.",
+			"sourceUrl": "https://storage.googleapis.com/stc-channels/%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84%20%D9%88%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20%D9%85%D8%AD%D8%AF%D9%88%D8%AF..pdf"
+		}
+	},
+	{
+		"chunk": "لا يمكن للمستخدم تفعيل استثناء سياسة الاستخدام العادل (FUP Exception VAS) لخدمة قيمة مضافة متعارضة في حال كان نوع آخر مفعلاً بالفعل.\n\n| Name | Previous Value | Value | Action | Description | Product Id |\n|------|----------------|-------|--------|-------------|------------|\n| Call SMS Receiving Status | | | Existing | | |",
+		"metadata": {
+			"expirationDate": null,
+			"sourceName": "مفتاح سياسة الاستخدام العادل و شروط تفعيل مفتاح سياسة الاستخدام الغير محدود.",
+			"sourceUrl": "https://storage.googleapis.com/stc-channels/%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84%20%D9%88%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20%D9%85%D8%AD%D8%AF%D9%88%D8%AF..pdf"
+		}
+	},
+	{
+		"chunk": "يتم جلب تفاصيل استهلاك سياسة الاستخدام العادل (FUP) بشكل صحيح وعرضها في واجهة المستخدم (UI):\n\n| Product & Services |\n|--------------------|\n| Promise To FP |\n| New |\n\n| Product# | Service# | Primary Contact # | Reason | Status | Billing Account | Status Effective From | Service End Date |\n|-----------|----------|--------------------|--------|--------|-----------------|----------------------|------------------|\n| Ajjawal Busi... | Active | 18/8/2025 10:48:29 AM |\n\n| FUP Consumption Details |\n|-------------------------|\n\n| Service Number | Product Name | Arabic Product Name | Resource Group | Remaining Count | Consumed Usage(MBs) | Usage Threshold | Unit | Reset Date |\n|----------------|------------------|---------------------|----------------|-----------------|---------------------|-----------------|------|------------|\n| Business Quick... | باقة مجدودة – شهر | FUP.DATA | 8199 | 2041 | 10240 | MB | 21/8/2025 10:02:10 AM |",
+		"metadata": {
+			"expirationDate": null,
+			"sourceName": "مفتاح سياسة الاستخدام العادل و شروط تفعيل مفتاح سياسة الاستخدام الغير محدود.",
+			"sourceUrl": "https://storage.googleapis.com/stc-channels/%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84%20%D9%88%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20%D9%85%D8%AD%D8%AF%D9%88%D8%AF..pdf"
+		}
+	},
+	{
+		"chunk": "عند فصل الخدمة، يتم إزالة مفتاح الاستثناء من سياسة الاستخدام العادل (FUP Exception VAS - Free Key) باستخدام رمز الحذف (Deletion Action Code).",
+		"metadata": {
+			"expirationDate": null,
+			"sourceName": "مفتاح سياسة الاستخدام العادل و شروط تفعيل مفتاح سياسة الاستخدام الغير محدود.",
+			"sourceUrl": "https://storage.googleapis.com/stc-channels/%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84%20%D9%88%20%D8%B4%D8%B1%D9%88%D8%B7%20%D8%AA%D9%81%D8%B9%D9%8A%D9%84%20%D9%85%D9%81%D8%AA%D8%A7%D8%AD%20%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%20%D8%A7%D9%84%D8%BA%D9%8A%D8%B1%20%D9%85%D8%AD%D8%AF%D9%88%D8%AF..pdf"
+		}
+	}
+]
